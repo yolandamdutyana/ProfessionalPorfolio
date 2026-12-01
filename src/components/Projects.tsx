@@ -38,6 +38,20 @@ const projects: Project[] = [
       'Java Time API, Audio I/O & Exception Handling',
     ],
   },
+  {
+    title: 'EasyKanban – Task Management System',
+    description: 'A Java-based task management application that allows users to create, manage, search and delete tasks.',
+    tags: ['Java','NetBeans','JUnit5', 'OOP', 'Java Swing'],
+    //image:`${import.meta.env.BASE_URL}images/alarm.png`,
+    github: 'https://yolanda@github.com/yolandamdutyana/AdvancedTaskManager',
+    category: 'Java',
+    highlights: [
+      'User registration and login validation',
+      'Task creation and status tracking',
+      'Task searching and developer filtering',
+      'Task reporting and deletion functionality',
+      'JUnit 5 unit testing',
+    ],
 ];
 
 const filters = ['All', 'Web App', 'SaaS', 'Tool'];
