@@ -31,7 +31,7 @@ const projects: Project[] = [
   {
     title: 'EasyKanban – Task Management System',
     description: 'A Java-based task management application that allows users to create, manage, search and delete tasks.',
-    tags: ['Java','NetBeans','JUnit5', 'OOP'],
+    tags: ['Java','NetBeans','JUnit5', 'OOP', 'Java Swing'],
     image:`${import.meta.env.BASE_URL}images/EasyKanban.png`,
     github: 'https://github.com/yolandamdutyana/AdvancedTaskManager',
     category: 'Java',
