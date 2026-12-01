@@ -43,7 +43,7 @@ const projects: Project[] = [
     description: 'A Java-based task management application that allows users to create, manage, search and delete tasks.',
     tags: ['Java','NetBeans','JUnit5', 'OOP', 'Java Swing'],
     //image:`${import.meta.env.BASE_URL}images/alarm.png`,
-    github: 'https://yolanda@github.com/yolandamdutyana/AdvancedTaskManager',
+    github: 'https://github.com/yolandamdutyana/AdvancedTaskManager',
     category: 'Java',
     highlights: [
       'User registration and login validation',
