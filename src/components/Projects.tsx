@@ -14,17 +14,7 @@ type Project = {
 };
 
 const projects: Project[] = [
-  {
-    title: 'Artfolio CMS',
-    description:
-      'A headless CMS + portfolio builder for artists and designers. Custom rich-text editor, image galleries, and one-click Vercel deploys.',
-    tags: ['Node.js', 'React', 'S3', 'REST API'],
-    image: 'https://images.pexels.com/photos/196645/pexels-photo-196645.jpeg?auto=compress&cs=tinysrgb&w=800',
-    github: 'https://github.com',
-    live: 'https://example.com',
-    featured: true,
-    category: 'Tool',
-  },
+ 
   {
     title: 'Alarm clock',
     description: 'A Java-based alarm clock application developed using NetBeans, featuring time-based alarms and event-driven functionality.',
