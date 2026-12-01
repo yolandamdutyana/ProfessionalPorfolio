@@ -27,9 +27,9 @@ const projects: Project[] = [
   },
   {
     title: 'Alarm clock',
-    description: 'An alarm clock system',
+    description: 'A Java-based alarm clock application developed using NetBeans, featuring time-based alarms and event-driven functionality.',
     tags: ['Java','NetBeans'],
-    image:'${import.meta.env.BASE_URL}images/alarm.png',
+    image:`${import.meta.env.BASE_URL}images/alarm.png`,
     github: 'https://yolanda@github.com/yolandamdutyana/AlarmClock',
     category: 'Java',
     highlights: [
