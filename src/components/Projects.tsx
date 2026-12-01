@@ -29,7 +29,7 @@ const projects: Project[] = [
     title: 'Alarm clock',
     description: 'An alarm clock system',
     tags: ['Java','NetBeans'],
-    //image:,
+    image:'/images/alarm.png',
     github: 'https://yolanda@github.com/yolandamdutyana/AlarmClock',
     category: 'Java',
     highlights: [
