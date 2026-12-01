@@ -52,7 +52,7 @@ const projects: Project[] = [
       'Task reporting and deletion functionality',
       'JUnit 5 unit testing',
     ],
-];
+  };
 
 const filters = ['All', 'Web App', 'SaaS', 'Tool'];
 
