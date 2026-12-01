@@ -10,6 +10,7 @@ type Project = {
   live: string;
   featured?: boolean;
   category: string;
+  highlights?: string[];
 };
 
 const projects: Project[] = [
@@ -23,6 +24,19 @@ const projects: Project[] = [
     live: 'https://example.com',
     featured: true,
     category: 'Tool',
+  },
+  {
+    title: 'Alarm clock',
+    description: 'An alarm clock system',
+    tags: ['Java','NetBeans'],
+    //image:,
+    github: 'https://yolanda@github.com/yolandamdutyana/AlarmClock',
+    category: 'Java',
+    highlights: [
+      'Object-oriented programming',
+      'Event-Driven Programming & Thread Safety:',
+      'Java Time API, Audio I/O & Exception Handling',
+    ],
   },
 ];
 
