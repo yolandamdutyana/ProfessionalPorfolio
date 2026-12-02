@@ -45,7 +45,7 @@ const projects: Project[] = [
   },
   ];
 
-const filters = ['All', 'Web App', 'SaaS', 'Tool'];
+const filters = ['All', 'Web App', 'Java', 'Tool'];
 
 export default function Projects() {
   const [activeFilter, setActiveFilter] = useState('All');
