@@ -43,6 +43,20 @@ const projects: Project[] = [
       'JUnit 5 unit testing',
     ],
   },
+  {
+    title: 'Weather Application',
+    description: 'A Java CLI application that retrieves and filters 5-day global weather forecasts from the OpenWeatherMap REST API with built-in date validation and JSON error handling.',
+    tags: ['Java','REST API','JSON', 'HTTP Client', 'OpenWeatherMap API'],
+    image:`${import.meta.env.BASE_URL}images/WeatherApplication.png`,
+    github: 'https://github.com/yolandamdutyana/WeatherApplication',
+    category: 'Java',
+    highlights: [
+      'Real-Time Weather Integration',
+      'Nested JSON Parsing',
+      'Defensive Input Validatio',
+      'URL Encoding & API Error Handling',
+    ],
+  },
   ];
 
 const filters = ['All', 'Web App', 'Java', 'Tool'];
