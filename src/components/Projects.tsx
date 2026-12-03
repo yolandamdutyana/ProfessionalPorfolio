@@ -58,17 +58,17 @@ const projects: Project[] = [
     ],
   },
   {
-    title: 'SineThemba',
-    description: 'A Java CLI application that retrieves and filters 5-day global weather forecasts from the OpenWeatherMap REST API with built-in date validation and JSON error handling.',
-    tags: ['Java','REST API','JSON', 'HTTP Client', 'OpenWeatherMap API'],
-    image:`${import.meta.env.BASE_URL}images/WeatherApplication.png`,
-    github: 'https://github.com/yolandamdutyana/WeatherApplication',
-    category: 'Java',
-    highlights: [
-      'Real-Time Weather Integration',
-      'Nested JSON Parsing',
-      'Defensive Input Validatio',
-      'URL Encoding & API Error Handling',
+  title: "SineThemba",
+  description: "A website developed for a non-profit organisation based in the Eastern Cape, dedicated to combating malnutrition through nutrition education, sustainable food gardening and youth empowerment. The project highlights the organisation's mission to equip young people with practical skills and knowledge to make healthier food choices, grow their own food and contribute to food security within their communities.",
+  tags: ["Web Development", "Non-Profit", "Community Development"],
+  image: "/images/SineThemba.png",
+  github: "https://github.com/yolandamdutyana/SineThemba",
+  category: "Web Development",
+  highlights: [
+    "Developed a digital platform to communicate the organisation's mission and objectives.",
+    "Promotes awareness of nutrition, healthy eating and sustainable food production.",
+    "Highlights youth development and practical food-growing education.",
+    "Supports the organisation's digital presence and community outreach."
     ],
   },
   ];
