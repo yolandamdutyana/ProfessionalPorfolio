@@ -61,7 +61,7 @@ const projects: Project[] = [
   title: "SineThemba",
   description: "A website developed for a non-profit organisation based in the Eastern Cape, dedicated to combating malnutrition through nutrition education, sustainable food gardening and youth empowerment. The project highlights the organisation's mission to equip young people with practical skills and knowledge to make healthier food choices, grow their own food and contribute to food security within their communities.",
   tags: ["Web Development", "Non-Profit", "Community Development"],
-  image: "/images/SineThemba.png",
+  image: `${import.meta.env.BASE_URL}images/SineThemba.png`,
   github: "https://github.com/yolandamdutyana/SineThemba",
   category: "Web Development",
   highlights: [
@@ -73,7 +73,7 @@ const projects: Project[] = [
   },
   ];
 
-const filters = ['All', 'Web App', 'Java', 'Tool'];
+const filters = ['All', 'Web Dev', 'Java', 'Tool'];
 
 export default function Projects() {
   const [activeFilter, setActiveFilter] = useState('All');
